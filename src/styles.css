@@ -423,3 +423,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
   .story .scene-text{bottom:82px}
 }
 .instalar { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+.convite { position: fixed; z-index: 1000; left: 12px; right: 12px; bottom: calc(96px + env(safe-area-inset-bottom)); max-width: 420px; margin: 0 auto; display: flex; gap: 14px; padding: 16px; background: #16130f; color: #f3ece0; border: 1px solid rgba(224,164,58,.45); border-radius: 18px; box-shadow: 0 18px 50px rgba(0,0,0,.6); }
+.convite img { border-radius: 12px; flex: none; }
+.convite p { margin: 4px 0 12px; font-size: 14px; line-height: 1.4; color: #b0a696; }
+.convite-acoes { display: flex; gap: 8px; flex-wrap: wrap; }

@@ -5,6 +5,7 @@ import { SplitText } from 'gsap/SplitText';
 import ShinyText from './components/ShinyText.jsx';
 import Sections from './Sections.jsx';
 import BarraApp from './components/BarraApp.jsx';
+import ConviteApp from './components/ConviteApp.jsx';
 import { SHOP, BOOK, WA_BOOK, WA_COURSE } from './data.js';
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
@@ -252,6 +253,7 @@ export default function App() {
         <Sections />
 
         <BarraApp inicio={() => { goTo(0); window.scrollTo({ top: 0, behavior: 'smooth' }); }} />
+        <ConviteApp />
 
         <div className="fabs">
           <a className="fab wa-fab" href={WA_COURSE} target="_blank" rel="noopener">🎓 Curso no WhatsApp</a>
