@@ -167,7 +167,7 @@ export default function App() {
   return (
     <div ref={root}>
         <header className="nav">
-          <div className="brand"><img className="marca" src="img/simbolo.svg" alt="" width="42" height="42" /><span>MATHEUS HENRIQUE</span></div>
+          <button type="button" className="brand" aria-label="Matheus Henrique: voltar ao início" onClick={() => { goTo(0); window.scrollTo({ top: 0, behavior: 'smooth' }); }}><img className="marca" src="img/simbolo.svg" alt="" width="42" height="42" /><span>MATHEUS HENRIQUE</span></button>
           <nav className={menu ? 'open' : ''} onClick={() => setMenu(false)}>
             <button onClick={() => { goTo(0); window.scrollTo({ top: 0, behavior: 'smooth' }); }}>Início</button>
             <button onClick={() => toSection('servicos')}>Serviços</button>

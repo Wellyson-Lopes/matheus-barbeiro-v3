@@ -429,3 +429,4 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 .convite-acoes { display: flex; gap: 8px; flex-wrap: wrap; }
 .brand img.marca{border:0;border-radius:0;width:42px;height:42px;object-fit:contain;flex:none}
 .logo-rodape{display:block;width:240px;height:auto;margin:0 auto 12px;flex-basis:100%;max-height:182px;object-fit:contain}
+button.brand{background:none;border:0;padding:0;color:inherit;font-family:inherit;cursor:pointer;text-transform:none}

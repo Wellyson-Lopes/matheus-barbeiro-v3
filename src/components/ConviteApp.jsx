@@ -25,7 +25,7 @@ export default function ConviteApp() {
     <div className="convite" role="dialog" aria-label="Instalar aplicativo">
       <img src="icons/icon-192.png" alt="" width="48" height="48" />
       <div>
-        <b>Instalar o app do Matheus?</b>
+        <b>Instalar o app MH - Barbeiro?</b>
         <p>{convite ? 'Agende mais rápido, direto da tela do seu celular.' : 'Toque em Compartilhar e depois em “Adicionar à Tela de Início”.'}</p>
         <div className="convite-acoes">
           {convite && <button type="button" className="btn sm" onClick={instalar}>Instalar</button>}
