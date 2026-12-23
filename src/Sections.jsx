@@ -3,6 +3,7 @@ import { flushSync } from 'react-dom';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { SHOP, ADDRESS, BOOK, WA, WA_BOOK, waService, WA_COURSE, MAPS_ROUTE, IG, SERVICES, REELS, COURSE_OPTS, PHOTOS, slug } from './data.js';
+import Visitas from './components/Visitas.jsx';
 import Mapa from './components/Mapa.jsx';
 import { IconeWhats } from './components/Icones.jsx';
 
@@ -211,6 +212,7 @@ export default function Sections() {
       <footer>
         <span>© {new Date().getFullYear()} Matheus Henrique · Barbeiro em Campina Grande-PB</span>
         <span><a href={WA_COURSE} target="_blank" rel="noopener">Curso de barbeiro no WhatsApp</a> · <a href={IG} target="_blank" rel="noopener">@esseematheus</a></span>
+        <Visitas />
       </footer>
     </div>
   );
