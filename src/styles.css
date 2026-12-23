@@ -427,6 +427,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offs
 .convite img { border-radius: 12px; flex: none; }
 .convite p { margin: 4px 0 12px; font-size: 14px; line-height: 1.4; color: #b0a696; }
 .convite-acoes { display: flex; gap: 8px; flex-wrap: wrap; }
-.brand img.marca{border:0;border-radius:0;width:42px;height:42px;object-fit:contain;flex:none}
-.logo-rodape{display:block;width:240px;height:auto;margin:0 auto 12px;flex-basis:100%;max-height:182px;object-fit:contain}
+
+.foto-rodape{display:block;width:96px;height:96px;margin:0 calc(50% - 48px) 12px;border-radius:50%;object-fit:cover;border:2px solid var(--gold2)}
 button.brand{background:none;border:0;padding:0;color:inherit;font-family:inherit;cursor:pointer;text-transform:none}
