@@ -211,6 +211,7 @@ export default function Sections() {
       </section>
 
       <footer>
+        <img className="logo-rodape" src="img/logo.svg" alt="Matheus Henrique, barbeiro e educador" width="240" height="178" loading="lazy" />
         <span>© {new Date().getFullYear()} Matheus Henrique · Barbeiro em Campina Grande-PB</span>
         <span><a href={WA_COURSE} target="_blank" rel="noopener">Curso de barbeiro no WhatsApp</a> · <a href={IG} target="_blank" rel="noopener">@esseematheus</a></span>
         <Visitas />

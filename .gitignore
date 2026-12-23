@@ -6,3 +6,4 @@ PROMPTS-*.md
 ferramenta-tirar-logo.py
 .env*
 .vite/
+logo/
